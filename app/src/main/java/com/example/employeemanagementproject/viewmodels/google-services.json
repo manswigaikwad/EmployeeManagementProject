@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "110101121990",
+    "project_id": "employeemanagementprojec-634a5",
+    "storage_bucket": "employeemanagementprojec-634a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110101121990:android:7e5beb7559282d13c200c7",
+        "android_client_info": {
+          "package_name": "com.example.employeemanagementproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDJTDSWxv5lX8CSlkJjCk5Xbg7tpG3SVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110101121990:android:813ec6657f52580ec200c7",
+        "android_client_info": {
+          "package_name": "com.jnec.employeemanagementproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDJTDSWxv5lX8CSlkJjCk5Xbg7tpG3SVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

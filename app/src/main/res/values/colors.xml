@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF4081</color>
+    
+    <!-- Common Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#EEEEEE</color>
+    
+    <!-- Task Priority Colors -->
+    <color name="priority_high">#F44336</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_low">#4CAF50</color>
+    
+    <!-- Task Status Colors -->
+    <color name="status_completed">#4CAF50</color>
+    <color name="status_in_progress">#2196F3</color>
+    <color name="status_pending">#FFC107</color>
+    
+    <!-- Leave Status Colors -->
+    <color name="leave_approved">#4CAF50</color>
+    <color name="leave_pending">#FFC107</color>
+    <color name="leave_rejected">#F44336</color>
+    
+    <!-- Attendance Status Colors -->
+    <color name="attendance_present">#4CAF50</color>
+    <color name="attendance_absent">#F44336</color>
+    <color name="attendance_late">#FF9800</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+</resources>
